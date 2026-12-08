@@ -1,0 +1,9 @@
+{
+  "name": "고욤 테트리스",
+  "short_name": "고욤 테트리스",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#12151c",
+  "theme_color": "#12151c"
+}
